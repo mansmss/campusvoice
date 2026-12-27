@@ -1,0 +1,25 @@
+id,category,location,title,details
+1,Connectivity,Library,Wi-Fi drops near library windows,Connection cuts out every few minutes on the second floor.
+2,Equipment,B204,Projector shows a blue screen,The lecture computer connects but the slides are missing.
+3,Facilities,East wing,Heating off in east corridor,The radiators along the corridor are cold.
+4,Study spaces,Library,Quiet room has broken chairs,The seats by the book shelves wobble.
+5,Schedule,A310,Physics seminar timetable conflict,The seminar overlaps with the calculus class.
+6,Facilities,Main hall,Water fountain leaking,Water collects beside the entrance.
+7,Connectivity,B204,Wi-Fi password prompt repeats,The campus login keeps appearing after a successful connection.
+8,Equipment,Library,Printer jam on second floor,Paper gets stuck before printing starts.
+9,Study spaces,North wing,No free group study tables,All group areas fill up by noon.
+10,Schedule,B204,Lab room changed without notice,The published location differs from the classroom door sign.
+11,Equipment,A310,Microphone makes buzzing noise,The lecturer cannot be heard at the back.
+12,Facilities,Library,Air conditioning too cold,The reading area is uncomfortable after lunch.
+13,Connectivity,Library,Library login portal unavailable,The sign-in page never opens on mobile.
+14,Connectivity,Library,Slow network at library desks,Downloads are slow but the connection stays active.
+15,Equipment,B204,Projector remote is missing,The unit can only be switched on manually.
+16,Equipment,A310,Projector shows a blue screen,No picture reaches the screen in this classroom.
+17,Study spaces,Library,Quiet room too noisy,Visitors take calls near the entrance.
+18,Facilities,Main hall,Water fountain filter light,The maintenance indicator has turned red.
+19,Schedule,A310,Physics seminar room changed,The schedule now lists the wrong building.
+20,Equipment,Library,Printer missing toner,Printouts are faint but the paper moves normally.
+21,Facilities,East wing,Corridor lights off,The overhead lamps do not turn on.
+22,Schedule,B204,Lab timetable conflict,The class clashes with an elective.
+23,Equipment,A310,Speaker makes buzzing noise,The speaker hums when the microphone is disconnected.
+24,Facilities,Library,Reading area heating off,The radiator needs inspection.

@@ -1,0 +1,12 @@
+digraph Components {
+graph [rankdir=LR,margin=0,pad=.1,nodesep=.21,ranksep=.32]
+node [shape=box style="rounded,filled" fontname="Liberation Sans" fontsize=14 fillcolor="#e6f2ef" color="#57877f" fontcolor="#103630" margin=".11,.11"]
+edge [color="#34655e" arrowsize=.7 fontname="Liberation Sans" fontsize=11]
+ui[label="React + Tailwind\nFeed, form, dashboard"]
+api[label="Django REST\nSession + permissions" fillcolor="#154d47" fontcolor="white"]
+svc[label="Reports and votes\nWorkflow service"]
+rank[label="Ranking service\npoc/core.py"]
+log[label="Audit and alerts"]
+pg[shape=cylinder label="PostgreSQL"]
+ui->api[label=" JSON " dir=both];api->svc;svc->rank[dir=both];svc->pg;svc->log;log->pg
+}

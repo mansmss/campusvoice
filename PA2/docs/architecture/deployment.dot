@@ -1,0 +1,16 @@
+digraph Deployment {
+graph [rankdir=LR,pad=.15,ranksep=.8,fontname="Liberation Sans",fontsize=13]
+node [shape=box style="rounded,filled" fontname="Liberation Sans" fontsize=13 fillcolor="#e6f2ef" color="#57877f" margin=".16,.12"]
+edge [color="#34655e" fontname="Liberation Sans" fontsize=11]
+subgraph cluster_client { label="User device"; browser [label="Web browser\nReact client"] }
+subgraph cluster_host { label="Application host (planned, same origin)"
+ proxy [label="Web server\nTLS, static files"]
+ app [label="Application server\nDjango REST"]
+ db [shape=cylinder label="PostgreSQL"]
+ files [shape=folder label="Attachment storage"]
+}
+browser->proxy [label="HTTPS" dir=both]
+proxy->app [label="HTTP (internal)" dir=both]
+app->db [label="SQL" dir=both]
+app->files [label="validated uploads" dir=both]
+}
