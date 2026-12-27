@@ -1,0 +1,23 @@
+test_cutoff (test_poc.Ranking.test_cutoff) ... ok
+test_hidden_and_resolved (test_poc.Ranking.test_hidden_and_resolved) ... ok
+test_limit_and_tie (test_poc.Ranking.test_limit_and_tie) ... ok
+test_match (test_poc.Ranking.test_match) ... ok
+test_no_shared_terms (test_poc.Ranking.test_no_shared_terms) ... ok
+test_order (test_poc.Ranking.test_order) ... ok
+test_priority (test_poc.Ranking.test_priority) ... ok
+test_sc11 (test_poc.Ranking.test_sc11) ... ok
+test_title_twins (test_poc.Ranking.test_title_twins) ... ok
+test_wifi (test_poc.Ranking.test_wifi) ... ok
+test_access (test_poc.Workflow.test_access) ... ok
+test_comment (test_poc.Workflow.test_comment) ... ok
+test_mask (test_poc.Workflow.test_mask) ... ok
+test_moderate (test_poc.Workflow.test_moderate) ... ok
+test_states (test_poc.Workflow.test_states) ... ok
+test_urgency (test_poc.Workflow.test_urgency) ... ok
+test_validation (test_poc.Workflow.test_validation) ... ok
+test_vote (test_poc.Workflow.test_vote) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.009s
+
+OK
