@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CampusVoice · Log in</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,"></head>
+<body>
+<main class="wrap" style="max-width:380px">
+<h1>CampusVoice</h1>
+<form id="auth" class="panel">
+<label>Username<input name="username" required minlength="3" maxlength="30" pattern="[A-Za-z0-9_]+" autocomplete="username"></label>
+<label>Password<input name="password" type="password" required minlength="8" maxlength="128" autocomplete="current-password"></label>
+<button class="primary wide" value="login">Log in</button>
+<button class="wide" value="register">Create account</button>
+<p id="error" role="alert"></p>
+</form>
+</main>
+<script src="/auth.js"></script></body></html>
