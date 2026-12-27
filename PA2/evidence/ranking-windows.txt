@@ -1,0 +1,49 @@
+Python 3.11.6 Windows AMD64
+cases.csv 4431e5a1ded8c8d8b9a6be2a3423634c7ce2372447211434e7abe1338d99af4f
+queries.csv 5c1aea275de8565b6ded0b1e045ddeaed78fd56ec6fbd6a1ddec335ec4740ba0
+Candidates: 24 Queries: 12
+
+Method exact
+target 01   ranked []   miss
+target 02   ranked []   miss
+target 03   ranked []   miss
+target 04   ranked []   miss
+target 05   ranked []   miss
+target 06   ranked []   miss
+target 07   ranked []   miss
+target 08   ranked []   miss
+target 09   ranked []   miss
+target 10   ranked [10]   hit
+target 11   ranked []   miss
+target 12   ranked []   miss
+Top 1: 1/12   Top 3: 1/12 (8.3%)
+
+Method lexical
+target 01   ranked [1, 7, 13]   hit
+target 02   ranked [2, 16, 15]   hit
+target 03   ranked [3, 21, 24]   hit
+target 04   ranked [4, 17, 19]   hit
+target 05   ranked [5, 22, 19]   hit
+target 06   ranked [6, 18]   hit
+target 07   ranked [7, 1]   hit
+target 08   ranked [8, 20]   hit
+target 09   ranked [9]   hit
+target 10   ranked [10, 19, 22]   hit
+target 11   ranked [11, 23]   hit
+target 12   ranked [24]   miss
+Top 1: 11/12   Top 3: 11/12 (91.7%)
+
+Method weighted
+target 01   ranked [1, 13, 14]   hit
+target 02   ranked [2, 16, 15]   hit
+target 03   ranked [3, 21]   hit
+target 04   ranked [4, 17]   hit
+target 05   ranked [5, 22, 19]   hit
+target 06   ranked [6, 18]   hit
+target 07   ranked [7]   hit
+target 08   ranked [8, 20]   hit
+target 09   ranked [9]   hit
+target 10   ranked [10, 22, 19]   hit
+target 11   ranked [11, 23]   hit
+target 12   ranked [24]   miss
+Top 1: 11/12   Top 3: 11/12 (91.7%)
