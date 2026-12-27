@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CampusVoice · AITU</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><div class="wrap bar"><div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M3 7Q3 3 7 3H29Q33 3 33 7V23Q33 27 28 27H15L6 34V27Q3 26 3 23Z" fill="#c9f36b"/><path d="M10 14V18M15 10V21M20 12V19M25 14V17" stroke="#113e35" stroke-width="3" stroke-linecap="round"/></svg>CampusVoice</div>
+<label class="persona">Demo view <select id="actor"><option>Student A</option><option>Student B</option><option>Moderator</option><option>Administrator</option></select></label></div></header>
+<main class="wrap">
+<div class="intro"><div><span class="eyebrow">ASTANA IT UNIVERSITY &nbsp; / &nbsp; PROTOTYPE</span><h1 id="heading">Campus issues</h1></div><button class="primary" id="new">＋ New report</button></div>
+<section id="stats" hidden></section>
+<div class="controls"><select aria-label="Filter category" id="category"></select><select aria-label="Filter status" id="status"></select><select aria-label="Sort by" id="sort"><option>Highest priority</option><option>Newest first</option></select><span id="count"></span></div>
+<div class="layout"><section id="feed" aria-label="Reports"></section>
+<aside><div id="side"></div><p class="note">Local demo · Synthetic data only. Restarting the server resets all changes.</p></aside></div>
+</main>
+<dialog id="modal"><form id="form"><div class="row"><h2>Report an issue</h2><button type="button" class="x" id="close" aria-label="Close">×</button></div>
+<label>Title<input name="title" required maxlength="120" placeholder="What happened?"></label>
+<div class="pair"><label>Category<select name="category"></select></label><label>Campus location<input name="location" required maxlength="80" placeholder="Library"></label></div>
+<div id="suggest" aria-live="polite"></div>
+<label>Description<textarea name="details" required rows="3" maxlength="1000" placeholder="Include the exact room or floor."></textarea></label>
+<label class="check"><input type="checkbox" name="masked"> Hide my name from students</label><small>Moderators and administrators can still see the author. Leave personal details out of the text.</small>
+<button class="primary wide">Submit report</button></form></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="/app.js"></script></body></html>
