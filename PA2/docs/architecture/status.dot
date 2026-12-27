@@ -1,0 +1,7 @@
+digraph State {
+graph [rankdir=LR,margin=0,pad=.09,ranksep=.35]
+node [shape=box style="rounded,filled" fontname="Liberation Sans" fontsize=15 fillcolor="#e6f2ef" color="#57877f" fontcolor="#103630" margin=".16,.14"]
+edge [color="#34655e" arrowsize=.7]
+Submitted -> "Under Review" -> "In Progress" -> Resolved
+Resolved[fillcolor="#154d47" fontcolor="white"]
+}

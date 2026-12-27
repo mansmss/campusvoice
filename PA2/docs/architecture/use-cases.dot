@@ -1,0 +1,19 @@
+digraph UseCases {
+graph [rankdir=LR,margin=0,pad=.08,nodesep=.13,ranksep=.5]
+node [shape=box style="rounded,filled" fontname="Liberation Sans" fontsize=14 fillcolor="#104d46" fontcolor="white" color="#306e64"]
+edge [color="#608780" dir=none]
+Student; Moderator; Administrator
+subgraph cluster_system {
+label="CampusVoice"; fontname="Liberation Sans"; fontsize=14;color="#8baea7";style=rounded
+node [shape=ellipse fillcolor="#e4f3ee" fontcolor="#133c37" fontsize=13]
+a[label="Find matches and submit  ·  FR-02, 10"]
+b[label="Filter, vote and comment  ·  FR-03–05"]
+c[label="Follow status and alerts  ·  FR-06, 08"]
+d[label="Hide or restore  ·  FR-07"]
+e[label="Assign and advance  ·  FR-06, 07"]
+f[label="Review scores and audit  ·  FR-09, 11"]
+}
+Student->{a b c}
+Moderator->d
+Administrator->{e f}
+}

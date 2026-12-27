@@ -1,0 +1,9 @@
+digraph CampusVoice {
+graph [rankdir=LR,bgcolor="white",margin=0,pad=.12,nodesep=.28,ranksep=.45]
+node [shape=box style="rounded,filled" fontname="Liberation Sans" fontsize=14 fillcolor="#e6f2ef" color="#57877f" fontcolor="#103630" margin=".18,.12"]
+edge [color="#34655e" fontname="Liberation Sans" fontsize=12 dir=both arrowsize=.7]
+Student -> CampusVoice [label="  reports, votes  \n  suggestions, updates  "]
+CampusVoice [label="CampusVoice\nWeb application" fillcolor="#154d47" fontcolor="white"]
+CampusVoice -> Moderator [label="  review queue  \n  hide / restore  "]
+CampusVoice -> Administrator [label="  dashboard  \n  assignment, status  "]
+}
